@@ -73,8 +73,8 @@ function Projects() {
       type: 'This Website',
       description: 'This portfolio website. Built with React and Vite with a clean gradient design.',
       tech: ['React', 'Vite', 'JavaScript', 'Bootstrap'],
-      live: '',
-      github: myGithub,
+      live: 'https://naveenprasath-14.github.io/Portfolio-React/',
+      github: myGithub + '/Portfolio-React',
     },
   ]
 
