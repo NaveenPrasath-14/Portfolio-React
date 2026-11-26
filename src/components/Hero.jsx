@@ -41,9 +41,15 @@ function Hero() {
 
               <div className="hero-buttons">
                
-                <a href="/resume.pdf" download="Naveen_Prasath_Resume.pdf" className="btn-main">
-                  <FaDownload /> Resume
+                
+                <a
+                  href={`${import.meta.env.BASE_URL}resume.pdf`}
+                  download="Naveen_Prasath_Resume.pdf"
+                  className="btn-main"
+                >
+                <FaDownload /> Resume
                 </a>
+
                 <a href="#projects" className="btn-outline-main">
                   View Projects <FaArrowDown />
                 </a>
@@ -54,8 +60,12 @@ function Hero() {
             <div className="col-lg-5 hero-right">
               <div className="photo-wrap">
                 <div className="photo-ring"></div>
-                <img src="/profile.jpg" alt="Naveen Prasath" className="photo-img" />
-
+                
+               <img
+                 src={`${import.meta.env.BASE_URL}profile.jpg`}
+                 alt="Naveen Prasath"
+                 className="photo-img"
+                />
                
                 <FaReact className="chip chip1" />
                 <FaJs className="chip chip2" />
